@@ -58,7 +58,7 @@
 
 ```bash
 # 1. 저장소 클론
-git clone https://github.com/YOUR_USERNAME/QuizTimer.git
+git clone https://github.com/DE611/QuizTimer.git
 cd QuizTimer
 
 # 2. 빌드 & 설치 (바탕화면에 앱 생성)
